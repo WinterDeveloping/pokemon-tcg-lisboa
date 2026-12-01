@@ -27,16 +27,16 @@ TZNAME:WET
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b586f9eb-db1a-46c5-8f1a-e437eb083133@pokedata.ovh
-DTSTAMP:20261129T231010Z
+UID:c61501e4-e38e-4a15-8fc0-9ab6555fcf24@pokedata.ovh
+DTSTAMP:20261201T074510Z
 SUMMARY:League Challenge · Deckout
-DTSTART;TZID=Europe/Lisbon:20261129T150000
-DTEND;TZID=Europe/Lisbon:20261129T190000
+DTSTART;TZID=Europe/Lisbon:20261213T150000
+DTEND;TZID=Europe/Lisbon:20261213T190000
 LOCATION:R. João Pires Pinto 39 1º Andar\, 8135\, Portugal
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournament
- s/26-11-015907/
+ s/26-12-008917/
 DESCRIPTION:League Challenge\nAlmancil · 210 km de Lisboa\nhttps://www.pok
- emon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-11-015907/
+ emon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-008917/
 CATEGORIES:League Challenge
 X-LOCAL:Almancil
 X-FEED:events-almancil.ics
