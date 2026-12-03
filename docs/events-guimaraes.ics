@@ -27,18 +27,17 @@ TZNAME:WET
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:46293d12-6812-4bf4-8c98-93a75a677395@pokedata.ovh
-DTSTAMP:20261114T213213Z
-SUMMARY:League Challenge · Mystic Mirage
-DTSTART;TZID=Europe/Lisbon:20261114T150000
-DTEND;TZID=Europe/Lisbon:20261114T190000
-LOCATION:Centro Comercial S. Francisco\, Alameda De São Dâmaso 2º Piso\,
-  Loja 9\, 4810-286 Guimarães\, Portugal
+UID:14a2366c-5df9-420c-b9d6-99d7dbee124a@pokedata.ovh
+DTSTAMP:20261203T133133Z
+SUMMARY:League Challenge · Zukacards
+DTSTART;TZID=Europe/Lisbon:20261220T140000
+DTEND;TZID=Europe/Lisbon:20261220T180000
+LOCATION:Parque Das Hortas 516C\, 4810-025 Guimarães\, Portugal
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournament
- s/26-11-006130/
-DESCRIPTION:League Challenge\nCusto: 6€\nGuimaraes · 311 km de Lisboa\nh
+ s/26-12-010480/
+DESCRIPTION:League Challenge\nCusto: 8€\nGuimaraes · 311 km de Lisboa\nh
  ttps://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26
- -11-006130/
+ -12-010480/
 CATEGORIES:League Challenge
 X-LOCAL:Guimaraes
 X-FEED:events-guimaraes.ics
