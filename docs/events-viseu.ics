@@ -27,16 +27,17 @@ TZNAME:WET
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:54ad7519-32cb-471f-8d13-d9f308a883a7@pokedata.ovh
-DTSTAMP:20261129T231010Z
+UID:faf33619-a499-4c3d-a37f-1ca80ba42a0a@pokedata.ovh
+DTSTAMP:20261204T091118Z
 SUMMARY:League Challenge · Gglounge
-DTSTART;TZID=Europe/Lisbon:20261129T150000
-DTEND;TZID=Europe/Lisbon:20261129T190000
+DTSTART;TZID=Europe/Lisbon:20261213T150000
+DTEND;TZID=Europe/Lisbon:20261213T190000
 LOCATION:52 R. De São Pedro\, Viseu\, Viseu 3500-025\, Pt
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournament
- s/26-11-014631/
-DESCRIPTION:League Challenge\nViseu · 241 km de Lisboa\nhttps://www.pokemo
- n.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-11-014631/
+ s/26-12-011630/
+DESCRIPTION:League Challenge\nCusto: 7€\nViseu · 241 km de Lisboa\nhttps
+ ://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-
+ 011630/
 CATEGORIES:League Challenge
 X-LOCAL:Viseu
 X-FEED:events-viseu.ics
