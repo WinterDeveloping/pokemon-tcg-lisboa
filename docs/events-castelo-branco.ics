@@ -28,10 +28,10 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:abacdb2a-3d1d-46fb-9967-8a4eb16ada96@pokedata.ovh
-DTSTAMP:20261204T194418Z
+DTSTAMP:20261205T042526Z
 SUMMARY:League Challenge · Loja Monster Trainer
-DTSTART;TZID=Europe/Lisbon:20261212T163000
-DTEND;TZID=Europe/Lisbon:20261212T203000
+DTSTART;TZID=Europe/Lisbon:20261213T163000
+DTEND;TZID=Europe/Lisbon:20261213T203000
 LOCATION:R. António Roxo E\, 6000-322 Castelo Branco\, Portugal
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournament
  s/26-12-002183/
