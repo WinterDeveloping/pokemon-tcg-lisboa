@@ -27,17 +27,17 @@ TZNAME:WET
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a69db111-9f6a-4a2b-bcc7-5af98a92be4b@pokedata.ovh
-DTSTAMP:20261121T221142Z
+UID:2629f1ce-074f-435b-8f8b-477508bfb78c@pokedata.ovh
+DTSTAMP:20261206T232447Z
 SUMMARY:League Challenge · Gecko Game Store E Café
-DTSTART;TZID=Europe/Lisbon:20261121T150000
-DTEND;TZID=Europe/Lisbon:20261121T190000
+DTSTART;TZID=Europe/Lisbon:20261213T150000
+DTEND;TZID=Europe/Lisbon:20261213T190000
 LOCATION:R. Dom António Valente Da Fonseca\, 5000-539 Vila Real\, Portugal
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournament
- s/26-11-011611/
-DESCRIPTION:League Challenge\nCusto: 12€\nVila Real · 310 km de Lisboa\n
+ s/26-12-014372/
+DESCRIPTION:League Challenge\nCusto: 10€\nVila Real · 310 km de Lisboa\n
  https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/2
- 6-11-011611/
+ 6-12-014372/
 CATEGORIES:League Challenge
 X-LOCAL:Vila Real
 X-FEED:events-vila-real.ics
