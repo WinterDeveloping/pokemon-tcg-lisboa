@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:14a2366c-5df9-420c-b9d6-99d7dbee124a@pokedata.ovh
-DTSTAMP:20261209T074254Z
+DTSTAMP:20261210T013207Z
 SUMMARY:League Challenge · Zukacards
 DTSTART;TZID=Europe/Lisbon:20261220T140000
 DTEND;TZID=Europe/Lisbon:20261220T180000
@@ -39,6 +39,60 @@ DESCRIPTION:League Challenge\nCusto: 8€\nGuimaraes · 311 km de Lisboa\nh
  ttps://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26
  -12-010480/
 CATEGORIES:League Challenge
+X-LOCAL:Guimaraes
+X-FEED:events-guimaraes.ics
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:6c7584fe-3b76-4231-8143-6722d84834bd@pokedata.ovh
+DTSTAMP:20261210T013207Z
+SUMMARY:League Challenge · Zukacards
+DTSTART;TZID=Europe/Lisbon:20270123T140000
+DTEND;TZID=Europe/Lisbon:20270123T180000
+LOCATION:Parque Das Hortas 516C\, 4810-025 Guimarães\, Portugal
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournament
+ s/27-01-005723/
+DESCRIPTION:League Challenge\nCusto: 8€\nGuimaraes · 311 km de Lisboa\nh
+ ttps://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27
+ -01-005723/
+CATEGORIES:League Challenge
+X-LOCAL:Guimaraes
+X-FEED:events-guimaraes.ics
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:6d0de056-a79c-42f7-96a8-a8722148351f@pokedata.ovh
+DTSTAMP:20261210T013207Z
+SUMMARY:League Challenge · Zukacards
+DTSTART;TZID=Europe/Lisbon:20270206T140000
+DTEND;TZID=Europe/Lisbon:20270206T180000
+LOCATION:Parque Das Hortas 516C\, 4810-025 Guimarães\, Portugal
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournament
+ s/27-02-004466/
+DESCRIPTION:League Challenge\nCusto: 8€\nGuimaraes · 311 km de Lisboa\nh
+ ttps://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27
+ -02-004466/
+CATEGORIES:League Challenge
+X-LOCAL:Guimaraes
+X-FEED:events-guimaraes.ics
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:10a6e451-03f8-4048-a18d-5d6567af0159@pokedata.ovh
+DTSTAMP:20261210T013207Z
+SUMMARY:League Cup · Zukacards
+DTSTART;TZID=Europe/Lisbon:20270213T103000
+DTEND;TZID=Europe/Lisbon:20270213T163000
+LOCATION:Parque Das Hortas 516C\, 4810-025 Guimarães\, Portugal
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournament
+ s/27-02-004467/
+DESCRIPTION:League Cup\nCusto: 18€\nGuimaraes · 311 km de Lisboa\nhttps:
+ //www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-02-0
+ 04467/
+CATEGORIES:League Cup
 X-LOCAL:Guimaraes
 X-FEED:events-guimaraes.ics
 STATUS:CONFIRMED
