@@ -27,26 +27,8 @@ TZNAME:WET
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d92bbf9a-3891-490a-b751-160434aa059e@pokedata.ovh
-DTSTAMP:20261220T203532Z
-SUMMARY:League Challenge · Weatherlight Games
-DTSTART;TZID=Europe/Lisbon:20261220T150000
-DTEND;TZID=Europe/Lisbon:20261220T190000
-LOCATION:2 R. Frei José Maria Évora\, Évora\, Évora 7005-206\, Pt
-URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournament
- s/26-12-020202/
-DESCRIPTION:League Challenge\nCusto: 6.5€\nÉvora · 107 km de Lisboa\nht
- tps://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-
- 12-020202/
-CATEGORIES:League Challenge
-X-LOCAL:Évora
-X-FEED:events-evora.ics
-STATUS:CONFIRMED
-TRANSP:OPAQUE
-END:VEVENT
-BEGIN:VEVENT
 UID:6b05110b-03d9-432b-9be8-f6918e0775fe@pokedata.ovh
-DTSTAMP:20261220T203532Z
+DTSTAMP:20261221T021326Z
 SUMMARY:League Cup · Weatherlight Games
 DTSTART;TZID=Europe/Lisbon:20270207T100000
 DTEND;TZID=Europe/Lisbon:20270207T160000
