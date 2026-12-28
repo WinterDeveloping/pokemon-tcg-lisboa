@@ -27,18 +27,18 @@ TZNAME:WET
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:435d6f79-fb1f-4fe6-ac0b-f0a83c27ef74@pokedata.ovh
-DTSTAMP:20261122T222920Z
-SUMMARY:League Cup · Zenith Game Store
-DTSTART;TZID=Europe/Lisbon:20261122T140000
-DTEND;TZID=Europe/Lisbon:20261122T200000
+UID:6cadd012-8fff-467e-9cd3-78dd024d9b1b@pokedata.ovh
+DTSTAMP:20261228T025249Z
+SUMMARY:League Challenge · Zenith Game Store
+DTSTART;TZID=Europe/Lisbon:20270117T150000
+DTEND;TZID=Europe/Lisbon:20270117T190000
 LOCATION:Av. Marquês De Pombal 7 420 25\, 2410-152 Leiria\, Portugal
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournament
- s/26-11-010626/
-DESCRIPTION:League Cup\nCusto: 6€\nLeiria · 117 km de Lisboa\nhttps://ww
- w.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-11-01062
- 6/
-CATEGORIES:League Cup
+ s/27-01-009016/
+DESCRIPTION:League Challenge\nCusto: 6€\nLeiria · 117 km de Lisboa\nhttp
+ s://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01
+ -009016/
+CATEGORIES:League Challenge
 X-LOCAL:Leiria
 X-FEED:events-leiria.ics
 STATUS:CONFIRMED
