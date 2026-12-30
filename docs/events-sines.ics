@@ -27,18 +27,54 @@ TZNAME:WET
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b97bcc80-1048-4809-8dd9-8d2cf69cf0da@pokedata.ovh
-DTSTAMP:20261204T194418Z
+UID:8c62efbd-5357-4d83-96e5-fad386663cb4@pokedata.ovh
+DTSTAMP:20261230T224721Z
 SUMMARY:League Challenge · Galeria Bt
-DTSTART;TZID=Europe/Lisbon:20261204T203000
-DTEND;TZID=Europe/Lisbon:20261205T003000
+DTSTART;TZID=Europe/Lisbon:20270103T143000
+DTEND;TZID=Europe/Lisbon:20270103T183000
 LOCATION:R. Gomes Freire Gen. 19 1\, 7520-214 Sines\, Portugal
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournament
- s/26-12-008149/
-DESCRIPTION:League Challenge\nCusto: €10\nSines · 88 km de Lisboa\nhttps
- ://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-
- 008149/
+ s/27-01-012717/
+DESCRIPTION:League Challenge\nCusto: 10€\nSines · 88 km de Lisboa\nhttps
+ ://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-
+ 012717/
 CATEGORIES:League Challenge
+X-LOCAL:Sines
+X-FEED:events-sines.ics
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:e58e490c-6d4c-48a3-b1fc-8a21c1c63ca8@pokedata.ovh
+DTSTAMP:20261230T224721Z
+SUMMARY:League Cup · Galeria Bt
+DTSTART;TZID=Europe/Lisbon:20270110T143000
+DTEND;TZID=Europe/Lisbon:20270110T203000
+LOCATION:R. Gomes Freire Gen. 19 1\, 7520-214 Sines\, Portugal
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournament
+ s/27-01-012746/
+DESCRIPTION:League Cup\nCusto: €10\nSines · 88 km de Lisboa\nhttps://www
+ .pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-012746
+ /
+CATEGORIES:League Cup
+X-LOCAL:Sines
+X-FEED:events-sines.ics
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:21130aa1-c268-48c8-afb4-be3d4675f91b@pokedata.ovh
+DTSTAMP:20261230T224721Z
+SUMMARY:Pre-Release · Galeria Bt
+DTSTART;TZID=Europe/Lisbon:20270126T203000
+DTEND;TZID=Europe/Lisbon:20270127T003000
+LOCATION:R. Gomes Freire Gen. 19 1\, 7520-214 Sines\, Portugal
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournament
+ s/27-01-012757/
+DESCRIPTION:Pre-Release\nCusto: 35€\nSines · 88 km de Lisboa\nhttps://ww
+ w.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-01275
+ 7/
+CATEGORIES:Pre-Release
 X-LOCAL:Sines
 X-FEED:events-sines.ics
 STATUS:CONFIRMED

@@ -27,18 +27,54 @@ TZNAME:WET
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:faf33619-a499-4c3d-a37f-1ca80ba42a0a@pokedata.ovh
-DTSTAMP:20261213T195849Z
-SUMMARY:League Challenge · Gglounge
-DTSTART;TZID=Europe/Lisbon:20261213T150000
-DTEND;TZID=Europe/Lisbon:20261213T190000
-LOCATION:52 R. De São Pedro\, Viseu\, Viseu 3500-025\, Pt
+UID:6083d95b-8de5-4b0c-89fb-159d6bbc96b1@pokedata.ovh
+DTSTAMP:20261230T224721Z
+SUMMARY:League Cup · Gg Lounge
+DTSTART;TZID=Europe/Lisbon:20270110T103000
+DTEND;TZID=Europe/Lisbon:20270110T163000
+LOCATION:R. De São Pedro 52 Cave B\, 3500-696 Viseu\, Portugal
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournament
- s/26-12-011630/
-DESCRIPTION:League Challenge\nCusto: 7€\nViseu · 241 km de Lisboa\nhttps
- ://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-
- 011630/
-CATEGORIES:League Challenge
+ s/27-01-012699/
+DESCRIPTION:League Cup\nCusto: 10€\nViseu · 238 km de Lisboa\nhttps://ww
+ w.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-01269
+ 9/
+CATEGORIES:League Cup
+X-LOCAL:Viseu
+X-FEED:events-viseu.ics
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:6a605305-6d5c-4ab5-a704-346d02089ff8@pokedata.ovh
+DTSTAMP:20261230T224721Z
+SUMMARY:Pre-Release · Gg Lounge
+DTSTART;TZID=Europe/Lisbon:20270123T210000
+DTEND;TZID=Europe/Lisbon:20270124T010000
+LOCATION:R. De São Pedro 52 Cave B\, 3500-696 Viseu\, Portugal
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournament
+ s/27-01-012660/
+DESCRIPTION:Pre-Release\nCusto: 30€\nViseu · 238 km de Lisboa\nhttps://w
+ ww.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-0126
+ 60/
+CATEGORIES:Pre-Release
+X-LOCAL:Viseu
+X-FEED:events-viseu.ics
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:a0fcc44f-1b8c-4ccd-9b5e-c267fa415726@pokedata.ovh
+DTSTAMP:20261230T224721Z
+SUMMARY:Pre-Release · Gg Lounge
+DTSTART;TZID=Europe/Lisbon:20270124T150000
+DTEND;TZID=Europe/Lisbon:20270124T190000
+LOCATION:R. De São Pedro 52 Cave B\, 3500-696 Viseu\, Portugal
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournament
+ s/27-01-012664/
+DESCRIPTION:Pre-Release\nCusto: 30€\nViseu · 238 km de Lisboa\nhttps://w
+ ww.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-0126
+ 64/
+CATEGORIES:Pre-Release
 X-LOCAL:Viseu
 X-FEED:events-viseu.ics
 STATUS:CONFIRMED
