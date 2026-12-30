@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:bbae1ebe-719a-43db-8943-1731d391842e@pokedata.ovh
-DTSTAMP:20261229T224334Z
+DTSTAMP:20261230T033243Z
 SUMMARY:League Challenge · Mulligan Games
 DTSTART;TZID=Europe/Lisbon:20270116T150000
 DTEND;TZID=Europe/Lisbon:20270116T190000
@@ -45,8 +45,62 @@ STATUS:CONFIRMED
 TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
+UID:458b20fb-5971-4859-82d1-75fb85db2c1b@pokedata.ovh
+DTSTAMP:20261230T033243Z
+SUMMARY:Pre-Release · Mulligan Games
+DTSTART;TZID=Europe/Lisbon:20270123T150000
+DTEND;TZID=Europe/Lisbon:20270123T190000
+LOCATION:R. Manuel Pontes Da Horta\, 8125-406 Quarteira\, Portugal
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournament
+ s/27-01-011745/
+DESCRIPTION:Pre-Release\nCusto: 32€\nQuarteira · 205 km de Lisboa\nhttps
+ ://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-
+ 011745/
+CATEGORIES:Pre-Release
+X-LOCAL:Quarteira
+X-FEED:events-quarteira.ics
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:def7dafd-b639-4c74-87c1-759bf13105dc@pokedata.ovh
+DTSTAMP:20261230T033243Z
+SUMMARY:Pre-Release · Mulligan Games
+DTSTART;TZID=Europe/Lisbon:20270130T150000
+DTEND;TZID=Europe/Lisbon:20270130T190000
+LOCATION:R. Manuel Pontes Da Horta\, 8125-406 Quarteira\, Portugal
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournament
+ s/27-01-011748/
+DESCRIPTION:Pre-Release\nCusto: 32€\nQuarteira · 205 km de Lisboa\nhttps
+ ://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-
+ 011748/
+CATEGORIES:Pre-Release
+X-LOCAL:Quarteira
+X-FEED:events-quarteira.ics
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:c0e15b66-25f1-4d7f-94e1-6435b9aab9d0@pokedata.ovh
+DTSTAMP:20261230T033243Z
+SUMMARY:Pre-Release · Mulligan Games
+DTSTART;TZID=Europe/Lisbon:20270131T150000
+DTEND;TZID=Europe/Lisbon:20270131T190000
+LOCATION:R. Manuel Pontes Da Horta\, 8125-406 Quarteira\, Portugal
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournament
+ s/27-01-011749/
+DESCRIPTION:Pre-Release\nCusto: 32€\nQuarteira · 205 km de Lisboa\nhttps
+ ://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-
+ 011749/
+CATEGORIES:Pre-Release
+X-LOCAL:Quarteira
+X-FEED:events-quarteira.ics
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
 UID:388fa513-b8ee-41a6-920b-a1d87632186d@pokedata.ovh
-DTSTAMP:20261229T224334Z
+DTSTAMP:20261230T033243Z
 SUMMARY:League Challenge · Mulligan Games
 DTSTART;TZID=Europe/Lisbon:20270206T150000
 DTEND;TZID=Europe/Lisbon:20270206T190000
@@ -64,7 +118,7 @@ TRANSP:OPAQUE
 END:VEVENT
 BEGIN:VEVENT
 UID:d43985af-4d30-4e0a-a599-45882153fcab@pokedata.ovh
-DTSTAMP:20261229T224334Z
+DTSTAMP:20261230T033243Z
 SUMMARY:League Cup · Mulligan Games
 DTSTART;TZID=Europe/Lisbon:20270213T100000
 DTEND;TZID=Europe/Lisbon:20270213T160000
