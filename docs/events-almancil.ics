@@ -27,17 +27,36 @@ TZNAME:WET
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c61501e4-e38e-4a15-8fc0-9ab6555fcf24@pokedata.ovh
-DTSTAMP:20261213T195849Z
+UID:c9344132-ebbf-46a5-a300-c492651316dd@pokedata.ovh
+DTSTAMP:20270101T224647Z
 SUMMARY:League Challenge · Deckout
-DTSTART;TZID=Europe/Lisbon:20261213T150000
-DTEND;TZID=Europe/Lisbon:20261213T190000
+DTSTART;TZID=Europe/Lisbon:20270124T140000
+DTEND;TZID=Europe/Lisbon:20270124T180000
 LOCATION:R. João Pires Pinto 39 1º Andar\, 8135\, Portugal
 URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournament
- s/26-12-008917/
-DESCRIPTION:League Challenge\nAlmancil · 210 km de Lisboa\nhttps://www.pok
- emon.com/us/pokemon-trainer-club/play-pokemon-tournaments/26-12-008917/
+ s/27-01-014201/
+DESCRIPTION:League Challenge\nCusto: 13€\nAlmancil · 210 km de Lisboa\nh
+ ttps://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27
+ -01-014201/
 CATEGORIES:League Challenge
+X-LOCAL:Almancil
+X-FEED:events-almancil.ics
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:1a989b17-3037-4a84-9e0a-bd4551830c49@pokedata.ovh
+DTSTAMP:20270101T224647Z
+SUMMARY:Pre-Release · Deckout
+DTSTART;TZID=Europe/Lisbon:20270131T140000
+DTEND;TZID=Europe/Lisbon:20270131T180000
+LOCATION:R. João Pires Pinto 39 1º Andar\, 8135\, Portugal
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournament
+ s/27-01-014199/
+DESCRIPTION:Pre-Release\nCusto: 35€\nAlmancil · 210 km de Lisboa\nhttps:
+ //www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-0
+ 14199/
+CATEGORIES:Pre-Release
 X-LOCAL:Almancil
 X-FEED:events-almancil.ics
 STATUS:CONFIRMED
