@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:3c2cc09e-5e4d-480e-9c60-e09491d883cd@pokedata.ovh
-DTSTAMP:20270101T224647Z
+DTSTAMP:20270102T033114Z
 SUMMARY:League Challenge · Gecko Game Store E Café
 DTSTART;TZID=Europe/Lisbon:20270117T150000
 DTEND;TZID=Europe/Lisbon:20270117T190000
@@ -39,6 +39,24 @@ DESCRIPTION:League Challenge\nCusto: 12€\nVila Real · 310 km de Lisboa\n
  https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/2
  7-01-007502/
 CATEGORIES:League Challenge
+X-LOCAL:Vila Real
+X-FEED:events-vila-real.ics
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:fb513795-fc55-493b-ae88-94d5169a0fd6@pokedata.ovh
+DTSTAMP:20270102T033114Z
+SUMMARY:Pre-Release · Gecko Game Store E Café
+DTSTART;TZID=Europe/Lisbon:20270124T150000
+DTEND;TZID=Europe/Lisbon:20270124T190000
+LOCATION:R. Dom António Valente Da Fonseca\, 5000-539 Vila Real\, Portugal
+URL:https://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournament
+ s/27-01-014360/
+DESCRIPTION:Pre-Release\nCusto: 32€\nVila Real · 310 km de Lisboa\nhttps
+ ://www.pokemon.com/us/pokemon-trainer-club/play-pokemon-tournaments/27-01-
+ 014360/
+CATEGORIES:Pre-Release
 X-LOCAL:Vila Real
 X-FEED:events-vila-real.ics
 STATUS:CONFIRMED
